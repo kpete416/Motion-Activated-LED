@@ -17,3 +17,5 @@ How it Works
 3. The Arduino records the detection time using millis().
 4. The LED stays on for 10 seconds after the last detected movement.
 5. If no additional movement is detected, the LED turns off.
+
+[Watch the Motion-Activated LED Demo](IMG_6358.mov)
