@@ -5,11 +5,11 @@ This project uses an Arduino Uno and a PIR motion sensor to detect movement and 
 
 COMPONENTS
 
-Arduino Uno
-Breadboard
-PIR Motion Sensor
-LED
-Jumper Wires
+1. Arduino Uno
+2. Breadboard
+3. PIR Motion Sensor
+4. LED
+5. Jumper Wires
 
 How it Works
 1. The PIR sensor monitors for movement.
